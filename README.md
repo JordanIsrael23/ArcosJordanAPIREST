@@ -56,7 +56,7 @@ Verificación de eliminación:
 
 <img width="423" height="818" alt="image" src="https://github.com/user-attachments/assets/b932ede3-fde7-4c50-b5b8-0d19b42ed917" />
 
-### GESTIÓN DE PORDUCTOS
+### GESTIÓN DE PRODUCTOS
 
 <img width="427" height="834" alt="image" src="https://github.com/user-attachments/assets/df71195d-8a33-47de-949f-5eaf5bd959c7" />
 
@@ -84,5 +84,26 @@ Verificación de actualización
 Verificación de eliminación. 
 <img width="398" height="790" alt="image" src="https://github.com/user-attachments/assets/d2312f50-5796-487c-928a-7f0793f5183b" />
 
+### CRUD DETALLE-MAESTRO (VENTAS)
+<img width="391" height="821" alt="image" src="https://github.com/user-attachments/assets/35c94c6c-34e6-41cd-a643-f40759606435" />
 
+### CREATE VENTA 
+<img width="404" height="830" alt="image" src="https://github.com/user-attachments/assets/76dc31e9-2302-4d21-8803-d73f31bb4e2c" />
 
+Opción de ver carrito de venta.
+
+<img width="423" height="825" alt="image" src="https://github.com/user-attachments/assets/c2313d98-788f-4436-801d-e0f3f3dcd005" />
+
+<img width="428" height="826" alt="image" src="https://github.com/user-attachments/assets/df466527-0c67-439d-b3ce-a3f06b7af6dc" />
+
+### READ VENTA
+
+<img width="444" height="840" alt="image" src="https://github.com/user-attachments/assets/14d29dd6-1998-404b-9a43-9672f190364c" />
+
+Ver los detalles de la venta
+
+<img width="440" height="851" alt="image" src="https://github.com/user-attachments/assets/8b76226b-5c28-4e64-b2f9-571595fd8fa8" />
+
+# RESTRICCIONES
+### UPDATE & DELETE MAESTRO - DETALLE 
+Cabe indicar que en el caso de normalidad, en una venta realizada no esta abierta a una actualización ni eliminación. Por lo cual no fueron implementadas en esta actividad en esta APP móvil. 
